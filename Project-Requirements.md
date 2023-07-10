@@ -19,37 +19,37 @@ c. MySQL Database: A MySQL database will store user information for authenticati
 
 a. User Registration and Authentication: 
 
-Users can create an account by providing the necessary information. 
+* Users can create an account by providing the necessary information. 
 
-User information will be stored in a MySQL database, including Ethereum addresses. 
+* User information will be stored in a MySQL database, including Ethereum addresses. 
 
-User authentication will be performed through the web interface using a secure login mechanism. 
+* User authentication will be performed through the web interface using a secure login mechanism. 
 
 b. Community Creation: 
 
-Users can create new communities by specifying the community name, description, and other relevant details. 
+* Users can create new communities by specifying the community name, description, and other relevant details. 
 
-The creator of a community becomes the initial administrator with certain privileges. 
+* The creator of a community becomes the initial administrator with certain privileges. 
 
 c. Community Membership: 
 
 Address verification process ?  
 
-Users can browse and join existing communities. 
+* Users can browse and join existing communities. 
 
-Community administrators can approve or reject membership requests. 
+* Community administrators can approve or reject membership requests. 
 
 d. Proposal Submission: 
 
-Community members can submit proposals related to their respective communities. 
+* Community members can submit proposals related to their respective communities. 
 
-Proposals may include descriptions, documentation, and other relevant information. 
+* Proposals may include descriptions, documentation, and other relevant information. 
 
 e. Proposal Voting: 
 
-Community members can vote on proposals within their communities. 
+* Community members can vote on proposals within their communities. 
 
-Each member will have a certain number of voting rights, which may be proportional to their community participation or other factors. 
+* Each member will have a certain number of voting rights, which may be proportional to their community participation or other factors. 
 
 Voting may be time-limited, and the results will be recorded. 
 
