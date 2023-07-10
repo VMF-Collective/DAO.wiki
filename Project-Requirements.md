@@ -1,6 +1,6 @@
 # DAO Requirement Document 
 
-1. Introduction The purpose of this requirement document is to outline the specifications for developing a decentralized autonomous organization (DAO) on the Polygon network. The DAO will enable users to join communities and participate in the governance process by voting on proposals relevant to their respective communities. Additionally, user information will be stored in a MySQL database for authentication and other related purposes. 
+Introduction The purpose of this requirement document is to outline the specifications for developing a decentralized autonomous organization (DAO) on the Polygon network. The DAO will enable users to join communities and participate in the governance process by voting on proposals relevant to their respective communities. Additionally, user information will be stored in a MySQL database for authentication and other related purposes. 
 
 
 ## 2. System Overview The DAO will consist of the following key components: 
@@ -51,13 +51,13 @@ e. Proposal Voting:
 
 * Each member will have a certain number of voting rights, which may be proportional to their community participation or other factors. 
 
-Voting may be time-limited, and the results will be recorded. 
+* Voting may be time-limited, and the results will be recorded. 
 
 f. Proposal Execution: 
 
-If a proposal receives the required number of votes (based on predefined rules), it will be executed automatically. 
+* If a proposal receives the required number of votes (based on predefined rules), it will be executed automatically. 
 
-Executable proposals may involve actions such as fund transfers, smart contract interactions, or any other predefined operations. 
+* Executable proposals may involve actions such as fund transfers, smart contract interactions, or any other predefined operations. 
 
 g. Proposal Results and History: 
 
@@ -69,9 +69,9 @@ Users can view the history of past proposals, including their details, voting re
 
 a. Security: 
 
-The system must ensure the security of user accounts and their associated Ethereum addresses. 
+* The system must ensure the security of user accounts and their associated Ethereum addresses. 
 
-Smart contracts should be audited and follow best practices to minimize the risk of vulnerabilities. 
+* Smart contracts should be audited and follow best practices to minimize the risk of vulnerabilities. 
 
 b. Scalability: 
 
@@ -85,26 +85,30 @@ Smart contract interactions and blockchain transactions should be optimized for 
 
 d. Integration: 
 
-The DAO system should integrate with the Polygon network for seamless execution of transactions and interactions. 
+* The DAO system should integrate with the Polygon network for seamless execution of transactions and interactions. 
 
-The MySQL database should be integrated securely with the web interface for user authentication and account management. 
+* The MySQL database should be integrated securely with the web interface for user authentication and account management. 
 
 e. User Experience: 
 
-The web interface should be intuitive, visually appealing, and accessible across different devices and browsers. 
+* The web interface should be intuitive, visually appealing, and accessible across different devices and browsers. 
 
-Clear instructions and guidance should be provided to users throughout the system. 
+* Clear instructions and guidance should be provided to users throughout the system. 
 
  
 
 ## 5. Technical Stack The following technologies and frameworks are recommended for implementing the DAO system: 
 
-Solidity: Programming language for developing smart contracts. 
+* Solidity: Programming language for developing smart contracts. 
 
-Truffle: Framework for smart contract development, testing, and deployment. 
+* ThridWEB SDK : Framework for smart contract development, testing, and deployment. 
 
-Web3.js: JavaScript library for interacting with smart contracts on the Ethereum network. 
+* Web3.js: JavaScript library for interacting with smart contracts on the Ethereum network. 
 
-React.js: JavaScript 
+* React.js: JavaScript 
+
+* Firebase : Database 
+
+* CSS : Bootstrap Tailwind 
 
  
