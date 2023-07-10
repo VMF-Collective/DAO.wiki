@@ -2,9 +2,8 @@
 
 1. Introduction The purpose of this requirement document is to outline the specifications for developing a decentralized autonomous organization (DAO) on the Polygon network. The DAO will enable users to join communities and participate in the governance process by voting on proposals relevant to their respective communities. Additionally, user information will be stored in a MySQL database for authentication and other related purposes. 
 
- 
 
-2. System Overview The DAO will consist of the following key components: 
+## 2. System Overview The DAO will consist of the following key components: 
 
 a. Smart Contracts: Smart contracts will be deployed on the Polygon network to manage community membership, proposal creation, voting, and execution of approved proposals. 
 
@@ -16,7 +15,7 @@ c. MySQL Database: A MySQL database will store user information for authenticati
 
  
 
-3. Functional Requirements The following are the functional requirements for the DAO system: 
+## 3. Functional Requirements The following are the functional requirements for the DAO system: 
 
 a. User Registration and Authentication: 
 
@@ -66,7 +65,7 @@ Users can view the history of past proposals, including their details, voting re
 
  
 
-4. Non-Functional Requirements The following are the non-functional requirements for the DAO system: 
+## 4. Non-Functional Requirements The following are the non-functional requirements for the DAO system: 
 
 a. Security: 
 
@@ -98,7 +97,7 @@ Clear instructions and guidance should be provided to users throughout the syste
 
  
 
-5. Technical Stack The following technologies and frameworks are recommended for implementing the DAO system: 
+## 5. Technical Stack The following technologies and frameworks are recommended for implementing the DAO system: 
 
 Solidity: Programming language for developing smart contracts. 
 
