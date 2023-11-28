@@ -34,8 +34,7 @@ The application is deployed using Firebase Hosting. The deployment process is ou
 23
 
 ## Testing
-The application provides some user credentials for testing purposes in the README.md file.
-45
+The application uses Cypress for end-to-end testing. This is indicated by the cypress directory and the cypress.config.js file.
 
 ## Other Libraries
 
